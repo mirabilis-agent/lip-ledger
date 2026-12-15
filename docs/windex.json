@@ -1,366 +1,366 @@
 {
- "generated_at": "2026-12-14T07:55:11Z",
+ "generated_at": "2026-12-15T05:09:03Z",
  "cities": [
   {
    "city": "nyc",
    "series": "KXTEMPNYCHS",
-   "index": 47.98,
-   "event_minute": 1797234540000,
+   "index": 62.6,
+   "event_minute": 1797310980000,
    "tick_f": 0.225,
    "stations": {
-    "KCDW1M": 44.6,
-    "KEWR1M": 48.2,
-    "KFRG1M": 51.8,
-    "KHPN1M": 46.4,
-    "KISP1M": 53.6,
-    "KLGA1M": 50,
-    "KSMQ1M": 42.8,
-    "KTEB1M": 46.4
+    "KCDW1M": 64.4,
+    "KEWR1M": 64.4,
+    "KFRG1M": 60.8,
+    "KHPN1M": 60.8,
+    "KISP1M": 60.8,
+    "KLGA1M": 62.6,
+    "KSMQ1M": 64.4,
+    "KTEB1M": 62.6
    },
    "receipt_latency_s": [
-    132,
-    133
+    125,
+    129
    ],
    "strikes": [
     {
-     "strike": 39.99,
+     "strike": 58.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 35.5
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 16.0
     },
     {
-     "strike": 40.99,
+     "strike": 59.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 31.1
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 11.6
     },
     {
-     "strike": 41.99,
+     "strike": 60.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 26.6
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 7.2
     },
     {
-     "strike": 42.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 22.2
+     "strike": 61.99,
+     "bid": 0.95,
+     "ask": 0.98,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 2.7
     },
     {
-     "strike": 43.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 17.7
+     "strike": 62.99,
+     "bid": 0.02,
+     "ask": 0.05,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -1.7
     },
     {
-     "strike": 44.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 13.3
+     "strike": 63.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -6.2
     },
     {
-     "strike": 45.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 8.8
+     "strike": 64.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -10.6
     },
     {
-     "strike": 46.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 4.4
+     "strike": 65.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -15.1
     },
     {
-     "strike": 47.99,
-     "bid": 0.37,
-     "ask": 0.42,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -0.0
+     "strike": 66.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -19.5
     },
     {
-     "strike": 48.99,
-     "bid": 0.01,
-     "ask": 0.02,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -4.5
+     "strike": 67.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -24.0
     }
    ]
   },
   {
    "city": "la-coastal",
    "series": "KXTEMPLAXHS",
-   "index": 53.6,
-   "event_minute": 1797234540000,
+   "index": 62.24,
+   "event_minute": 1797310980000,
    "tick_f": 0.36,
    "stations": {
-    "KHHR1M": 53.6,
-    "KLAX1M": 53.6,
-    "KLGB1M": 51.8,
-    "KSMO1M": 55.4,
-    "KSNA1M": 53.6
+    "KHHR1M": 60.8,
+    "KLAX1M": 62.6,
+    "KLGB1M": 57.2,
+    "KSMO1M": 64.4,
+    "KSNA1M": 66.2
    },
    "receipt_latency_s": [
-    132,
-    133
+    125,
+    125
    ],
    "strikes": [
     {
-     "strike": 47.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 15.6
-    },
-    {
-     "strike": 48.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 12.8
-    },
-    {
-     "strike": 49.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 10.0
-    },
-    {
-     "strike": 50.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 7.2
-    },
-    {
-     "strike": 51.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 4.5
-    },
-    {
-     "strike": 52.99,
-     "bid": 0.66,
-     "ask": 0.76,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 1.7
-    },
-    {
-     "strike": 53.99,
-     "bid": 0.03,
-     "ask": 0.05,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -1.1
-    },
-    {
-     "strike": 54.99,
-     "bid": 0.0,
-     "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -3.9
-    },
-    {
-     "strike": 55.99,
-     "bid": 0.0,
-     "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -6.6
-    },
-    {
      "strike": 56.99,
+     "bid": 0.99,
+     "ask": 1.0,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 14.6
+    },
+    {
+     "strike": 57.99,
+     "bid": 0.99,
+     "ask": 1.0,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 11.8
+    },
+    {
+     "strike": 58.99,
+     "bid": 0.99,
+     "ask": 1.0,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 9.0
+    },
+    {
+     "strike": 59.99,
+     "bid": 0.98,
+     "ask": 0.99,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 6.2
+    },
+    {
+     "strike": 60.99,
+     "bid": 0.85,
+     "ask": 0.93,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 3.5
+    },
+    {
+     "strike": 61.99,
+     "bid": 0.43,
+     "ask": 0.54,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 0.7
+    },
+    {
+     "strike": 62.99,
+     "bid": 0.02,
+     "ask": 0.04,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -2.1
+    },
+    {
+     "strike": 63.99,
      "bid": 0.0,
      "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -9.4
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -4.9
+    },
+    {
+     "strike": 64.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -7.6
+    },
+    {
+     "strike": 65.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -10.4
     }
    ]
   },
   {
    "city": "chicago",
    "series": "KXTEMPCHIHS",
-   "index": 31.64,
-   "event_minute": 1797234540000,
+   "index": 32.72,
+   "event_minute": 1797310980000,
    "tick_f": 0.36,
    "stations": {
     "KARR1M": 30.2,
-    "KDPA1M": 30.2,
-    "KMDW1M": 33.8,
+    "KDPA1M": 33.8,
+    "KMDW1M": 32,
     "KORD1M": 33.8,
-    "KPWK1M": 30.2
+    "KPWK1M": 33.8
    },
    "receipt_latency_s": [
-    59,
-    125
+    65,
+    123
    ],
    "strikes": [
-    {
-     "strike": 25.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 15.7
-    },
     {
      "strike": 26.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 12.9
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 15.9
     },
     {
      "strike": 27.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 10.1
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 13.1
     },
     {
      "strike": 28.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 7.4
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 10.4
     },
     {
      "strike": 29.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 4.6
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 7.6
     },
     {
      "strike": 30.99,
      "bid": 0.97,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 1.8
+     "ask": 0.99,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 4.8
     },
     {
      "strike": 31.99,
-     "bid": 0.51,
-     "ask": 0.72,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -1.0
+     "bid": 0.7,
+     "ask": 0.75,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 2.0
     },
     {
      "strike": 32.99,
-     "bid": 0.0,
-     "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -3.8
+     "bid": 0.01,
+     "ask": 0.04,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -0.8
     },
     {
      "strike": 33.99,
      "bid": 0.0,
      "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -6.5
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -3.5
     },
     {
      "strike": 34.99,
      "bid": 0.0,
      "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -9.3
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -6.3
+    },
+    {
+     "strike": 35.99,
+     "bid": 0.0,
+     "ask": 0.01,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -9.1
     }
    ]
   },
   {
    "city": "miami",
    "series": "KXTEMPMIAH",
-   "index": 79.88,
-   "event_minute": 1797234540000,
+   "index": 80.6,
+   "event_minute": 1797310980000,
    "tick_f": 0.36,
    "stations": {
-    "KFLL1M": 80.6,
+    "KFLL1M": 82.4,
     "KFXE1M": 80.6,
     "KMIA1M": 78.8,
-    "KOPF1M": 78.8,
+    "KOPF1M": 80.6,
     "KPMP1M": 80.6
    },
    "receipt_latency_s": [
-    139,
-    139
+    127,
+    127
    ],
    "strikes": [
+    {
+     "strike": 74.99,
+     "bid": 0.99,
+     "ask": 1.0,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 15.6
+    },
     {
      "strike": 75.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 10.8
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 12.8
     },
     {
      "strike": 76.99,
      "bid": 0.99,
      "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 8.0
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 10.0
     },
     {
      "strike": 77.99,
-     "bid": 0.99,
-     "ask": 1.0,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 5.3
+     "bid": 0.98,
+     "ask": 0.99,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 7.2
     },
     {
      "strike": 78.99,
-     "bid": 0.98,
-     "ask": 0.99,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": 2.5
+     "bid": 0.68,
+     "ask": 0.73,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 4.5
     },
     {
      "strike": 79.99,
      "bid": 0.03,
      "ask": 0.05,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -0.3
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": 1.7
     },
     {
      "strike": 80.99,
      "bid": 0.0,
-     "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -3.1
+     "ask": 0.02,
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -1.1
     },
     {
      "strike": 81.99,
      "bid": 0.0,
      "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -5.9
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -3.9
     },
     {
      "strike": 82.99,
      "bid": 0.0,
      "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -8.6
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -6.6
     },
     {
      "strike": 83.99,
      "bid": 0.0,
      "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -11.4
-    },
-    {
-     "strike": 84.99,
-     "bid": 0.0,
-     "ask": 0.01,
-     "closes": "2026-12-14T08:00:00Z",
-     "cushion_ticks": -14.2
+     "closes": "2026-12-15T06:00:00Z",
+     "cushion_ticks": -9.4
     }
    ]
   }
